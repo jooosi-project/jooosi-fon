@@ -57,7 +57,7 @@
     },
     "require-dev": {
         "rector/rector": "^0.17.1",
-        "symplify/easy-coding-standard": "^11.3"
+        "symplify/easy-coding-standard": "^13.4"
     },
     "require": {
         "php": ">=7.4",
